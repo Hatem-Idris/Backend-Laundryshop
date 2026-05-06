@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\Eerasoft-backend\\\u0633\u064A\u0634\u0646\u0632 \u0627\u0633\u0627\u0633\u064A\u0629 \u0628\u0634\u0645\u0647\u0646\u062F\u0633 \u0645\u062D\u0645\u062F \u0646\u0628\u064A\u0647\\session 2\\\u0627\u0644\u062A\u0627\u0633\u0643\\Carpet laundry\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FA1C6D83-9BC2-4FC1-AA44-6A4E3DB7AAC9}|Carpet laundry\\Carpet laundry.csproj|g:\\eerasoft-backend\\\u0633\u064A\u0634\u0646\u0632 \u0627\u0633\u0627\u0633\u064A\u0629 \u0628\u0634\u0645\u0647\u0646\u062F\u0633 \u0645\u062D\u0645\u062F \u0646\u0628\u064A\u0647\\session 2\\\u0627\u0644\u062A\u0627\u0633\u0643\\carpet laundry\\carpet laundry\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA1C6D83-9BC2-4FC1-AA44-6A4E3DB7AAC9}|Carpet laundry\\Carpet laundry.csproj|solutionrelative:carpet laundry\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "G:\\Eerasoft-backend\\\u0633\u064A\u0634\u0646\u0632 \u0627\u0633\u0627\u0633\u064A\u0629 \u0628\u0634\u0645\u0647\u0646\u062F\u0633 \u0645\u062D\u0645\u062F \u0646\u0628\u064A\u0647\\session 2\\\u0627\u0644\u062A\u0627\u0633\u0643\\Carpet laundry\\Carpet laundry\\Program.cs",
+              "RelativeDocumentMoniker": "Carpet laundry\\Program.cs",
+              "ToolTip": "G:\\Eerasoft-backend\\\u0633\u064A\u0634\u0646\u0632 \u0627\u0633\u0627\u0633\u064A\u0629 \u0628\u0634\u0645\u0647\u0646\u062F\u0633 \u0645\u062D\u0645\u062F \u0646\u0628\u064A\u0647\\session 2\\\u0627\u0644\u062A\u0627\u0633\u0643\\Carpet laundry\\Carpet laundry\\Program.cs",
+              "RelativeToolTip": "Carpet laundry\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T07:39:39.768Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

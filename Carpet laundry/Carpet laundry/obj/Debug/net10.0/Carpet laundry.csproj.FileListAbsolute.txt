@@ -1,0 +1,14 @@
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 2\التاسك\Carpet laundry\Carpet laundry\bin\Debug\net10.0\Carpet laundry.exe
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 2\التاسك\Carpet laundry\Carpet laundry\bin\Debug\net10.0\Carpet laundry.deps.json
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 2\التاسك\Carpet laundry\Carpet laundry\bin\Debug\net10.0\Carpet laundry.runtimeconfig.json
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 2\التاسك\Carpet laundry\Carpet laundry\bin\Debug\net10.0\Carpet laundry.dll
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 2\التاسك\Carpet laundry\Carpet laundry\bin\Debug\net10.0\Carpet laundry.pdb
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 2\التاسك\Carpet laundry\Carpet laundry\obj\Debug\net10.0\Carpet laundry.GeneratedMSBuildEditorConfig.editorconfig
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 2\التاسك\Carpet laundry\Carpet laundry\obj\Debug\net10.0\Carpet laundry.AssemblyInfoInputs.cache
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 2\التاسك\Carpet laundry\Carpet laundry\obj\Debug\net10.0\Carpet laundry.AssemblyInfo.cs
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 2\التاسك\Carpet laundry\Carpet laundry\obj\Debug\net10.0\Carpet laundry.csproj.CoreCompileInputs.cache
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 2\التاسك\Carpet laundry\Carpet laundry\obj\Debug\net10.0\Carpet laundry.dll
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 2\التاسك\Carpet laundry\Carpet laundry\obj\Debug\net10.0\refint\Carpet laundry.dll
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 2\التاسك\Carpet laundry\Carpet laundry\obj\Debug\net10.0\Carpet laundry.pdb
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 2\التاسك\Carpet laundry\Carpet laundry\obj\Debug\net10.0\Carpet laundry.genruntimeconfig.cache
+G:\Eerasoft-backend\سيشنز اساسية بشمهندس محمد نبيه\session 2\التاسك\Carpet laundry\Carpet laundry\obj\Debug\net10.0\ref\Carpet laundry.dll
